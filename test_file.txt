@@ -1,0 +1,2 @@
+Halo dari Python!
+Ini menggunakan context manager.
